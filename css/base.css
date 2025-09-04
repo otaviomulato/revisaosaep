@@ -1,0 +1,61 @@
+@import url('https://fonts.googleapis.com/css2?family=Story+Script&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Roboto', sans-serif;
+}
+
+body{
+    background-color: aliceblue;
+    color: rgb(29, 27, 30);
+    line-height: 3.0;
+}
+
+.main-header{
+    background-color: rgb(29, 27, 30);
+    color: aliceblue;
+    padding: 1rem;
+    text-align: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+.senai-title{
+    color: rgb(231, 189, 25);
+    font-family: 'Story Script', sans-serif;
+}
+nav ul{
+    list-style: none;
+    padding: 1rem 0 0 0;
+}
+
+nav ul li{
+    display: inline-block;
+    margin: 0 15px;
+}
+
+nav ul li a{
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+
+nav ul li a:hover{
+    color:rgb(231, 189, 25);
+}
+
+nav ul li a:active{
+    color:orange;
+    border-bottom: 2px solid orange;
+}
+
+.main-footer{
+    background-color: rgb(29, 27, 30);
+    color: aliceblue;
+    padding: 1rem 0;
+    text-align: center;
+    margin-top: 20dvh;
+}
+

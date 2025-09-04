@@ -1,0 +1,56 @@
+.btn{
+    display: inline-block;
+    background-color: crimson;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s, ease transform 0.2s ease;
+}
+.btn:hover{
+    background-color: gold;
+    transform: translateY(-2px);
+}
+
+main{
+    padding: 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+section{
+    margin-bottom: 2rem;
+    background-color: rgb(197, 194, 179);
+    padding: 2rem;
+    border-radius: 8px;
+    box-shadow: 0px 4px 8px rgb(252, 189, 198);
+}
+
+section h2{
+    text-align: center;
+    color: white;
+    margin-bottom: 1.5rem;
+}
+section p{
+    text-align: center;
+}
+.slogan-content{
+    text-align: center;
+    background: url(../src/image.jpg) no-repeat center center/cover;
+    color: rgb(255, 0, 0);
+    padding: 4rem 2rem;
+
+}
+.slogan h2{
+    font-size: 2rem;
+}
+.cantina-picture{
+    width: 50%;
+    height: 50%;
+}
+.aboutus{
+    text-align: center;
+}
