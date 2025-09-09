@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Cantina SENAI | Carrinho</title>
     <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/cart.css">
     <link href="https://fonts.googleapis.com/css2?family=Story+Script&display=swap" rel="stylesheet">
 </head>
 <body>
@@ -19,8 +20,23 @@
         </nav>
     </header>
 
+    <main>
+        <section class="card-section">
+            <h2>Meu pedido</h2>
+                <div id="card-itens-container">
+                    <p>Seu carrinho está Vazio</p>
+                </div>
+                <div class="card-total">
+                    <h3>Total: <span id="card-total-value">R$0,00</span></h3>
+                </div>
+                <button id="limpar-pedido" class="btn">LIMPAR</button>
+                <button id="check-btn" class="btn">Finalizar Pedido Via Whatsapp</button>
+        </section>
+    </main>
+
     <footer class="main-footer">
-        <p>Desenvolvido por maníacos programadores de DEV no SENAI 2-A</p>
+        <p>&copy;Desenvolvido por maníacos programadores de DEV no SENAI 2-A</p>
     </footer>
+    <script src="js/script.js"></script>
 </body>
 </html>
